@@ -1,7 +1,7 @@
 
 **Ship Safety Security Unit**
 
-#**Meet and Know Your GPU Assets: An AI Infrastructure Paper**
+**Meet and Know Your GPU Assets: An AI Infrastructure Paper**
 
 **Author:** Francisco Broissin - Officer for Marine Equipment
 
